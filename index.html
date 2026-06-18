@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en" class="skeleton-active">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Meta tags for premium details and SEO -->
+    <meta name="description" content="Clone of Netflix UI featuring premium transitions, custom posters, pure CSS scrolling carousel, and responsive grid layouts.">
+    <meta name="keywords" content="Netflix, UI Clone, CSS Carousel, Responsive Design, CSS animations">
+</head>
+<body>
+
+    <!-- SKELETON LOADER STATE (Simulated Loading Phase)-->
+    <div id="skeleton-container">
+        <!-- Header Skeleton -->
+        <div class="sk-header">
+            <div class="sk-logo skeleton"></div>
+            <div class="sk-nav-links">
+                <div class="sk-link skeleton"></div>
+                <div class="sk-link skeleton"></div>
+                <div class="sk-link skeleton"></div>
+                <div class="sk-link skeleton"></div>
+            </div>
+            <div class="sk-profile skeleton"></div>
+        </div>
+        <!-- Hero Banner Skeleton -->
+        <div class="sk-hero">
+            <div class="sk-hero-tag skeleton"></div>
+            <div class="sk-hero-title skeleton"></div>
+            <div class="sk-hero-desc skeleton"></div>
+            <div class="sk-hero-desc short skeleton"></div>
+            <div class="sk-hero-buttons">
+                <div class="sk-btn skeleton"></div>
+                <div class="sk-btn skeleton"></div>
+            </div>
+        </div>
+        <!-- Rows Skeleton -->
+        <div class="sk-row">
+            <div class="sk-row-title skeleton"></div>
+            <div class="sk-cards">
+                <div class="sk-card-landscape skeleton"></div>
+                <div class="sk-card-landscape skeleton"></div>
+                <div class="sk-card-landscape skeleton"></div>
+                <div class="sk-card-landscape skeleton"></div>
+                <div class="sk-card-landscape skeleton"></div>
+                <div class="sk-card-landscape skeleton"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ==========================================================================
+         MAIN APPLICATION CONTENT
+         ========================================================================== -->
+    <div id="main-content">
+        
+        <!-- Navigation Header -->
+        <header class="navbar" id="navbar">
+            <div class="nav-left">
+                <a href="#" class="logo">Netflix</a>
+                <ul class="nav-menu">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#">TV Shows</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">New & Popular</a></li>
+                    <li><a href="#">My List</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <!-- Interactive Search Box -->
+                <div class="search-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" placeholder="Titles, people, genres...">
+                </div>
+                
+                <span style="font-size: 14px; font-weight: 500; cursor: pointer;">Kids</span>
+                
+                <!-- Notifications button -->
+                <button class="nav-icon-btn" aria-label="Notifications">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                    <span class="badge">3</span>
+                </button>
+                
+                <!-- Profile Menu with Interactive Dropdown -->
+                <div class="profile-menu">
+                    <img class="profile-avatar" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="Profile avatar">
+                    <div class="profile-dropdown">
+                        <a href="#">Manage Profiles</a>
+                        <a href="#">Transfer Profile</a>
+                        <a href="#">Account</a>
+                        <a href="#">Help Center</a>
+                        <div class="divider"></div>
+                        <a href="#" style="text-align: center; font-weight: 600;">Sign out of Netflix</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Banner Section -->
+        <section class="hero-banner" style="background-image: url('file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/netflix_hero_banner_1781766580879.png'), url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?q=80&w=1920');">
+            <div class="hero-overlay-top"></div>
+            <div class="hero-overlay-dark"></div>
+            <div class="hero-overlay-bottom"></div>
+            
+            <div class="hero-content">
+                <div class="hero-tag">Netflix Original Series</div>
+                <h1 class="hero-title">NEON DRIFT: 2099</h1>
+                <div class="hero-meta">
+                    <span class="hero-match">98% Match</span>
+                    <span class="hero-year">2026</span>
+                    <span class="hero-maturity">18+</span>
+                    <span>5 Seasons</span>
+                    <span class="hero-maturity">Ultra HD 4K</span>
+                </div>
+                <p class="hero-desc">
+                    In the rain-slicked, neon-drenched corridors of Neo-Tokyo, a high-stakes cybernetic racer uncovers a corporate conspiracy that threatens to rewrite the memories of the entire metropolis.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-hero play">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                        Play
+                    </button>
+                    <button class="btn-hero info">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="16" x2="12" y2="12"/>
+                            <line x1="12" y1="8" x2="12.01" y2="8"/>
+                        </svg>
+                        More Info
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Rows Section -->
+        <main class="content-wrapper">
+
+            <!-- ROW 1: Netflix Originals (Portrait Cards) -->
+            <section class="movie-row-container movie-row-portrait">
+                <a href="#" class="movie-row-title">Netflix Originals</a>
+                <div class="movie-row-slider-wrapper">
+                    <!-- Pure CSS Carousel arrows linking to specific cards -->
+                    <a href="#orig-card-1" class="movie-row-nav-btn prev">&#8249;</a>
+                    <a href="#orig-card-5" class="movie-row-nav-btn next">&#8250;</a>
+                    
+                    <div class="movie-row">
+                        <!-- Card 1 -->
+                        <div class="movie-card-container" id="orig-card-1">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_1_1781766598490.png" alt="Stellar Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">99% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>2h 15m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Space Exploration</span><span class="genre-dot">&#8226;</span><span>Sci-Fi</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="movie-card-container" id="orig-card-2">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_2_1781766620608.png" alt="Synapse Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">95% Match</span>
+                                        <span class="card-maturity">18+</span>
+                                        <span>1h 58m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Cyberpunk</span><span class="genre-dot">&#8226;</span><span>Thriller</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="movie-card-container" id="orig-card-3">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_3_1781766641368.png" alt="Drift Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">92% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>1h 45m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Action</span><span class="genre-dot">&#8226;</span><span>High Octane</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="movie-card-container" id="orig-card-4">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_4_1781766664847.png" alt="Ashes Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">96% Match</span>
+                                        <span class="card-maturity">16+</span>
+                                        <span>2h 05m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Post-Apocalyptic</span><span class="genre-dot">&#8226;</span><span>Drama</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="movie-card-container" id="orig-card-5">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_5_1781766684637.png" alt="Echoes Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">94% Match</span>
+                                        <span class="card-maturity">18+</span>
+                                        <span>2h 02m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Mystery</span><span class="genre-dot">&#8226;</span><span>Thriller</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 (Reusing poster 1 to complete set of 6) -->
+                        <div class="movie-card-container" id="orig-card-6">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_1_1781766598490.png" alt="Stellar Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">91% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>2h 15m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Cosmos</span><span class="genre-dot">&#8226;</span><span>Sci-Fi</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ROW 2: Trending Now (Landscape Cards) -->
+            <section class="movie-row-container movie-row-landscape">
+                <a href="#" class="movie-row-title">Trending Now</a>
+                <div class="movie-row-slider-wrapper">
+                    <a href="#trend-card-1" class="movie-row-nav-btn prev">&#8249;</a>
+                    <a href="#trend-card-5" class="movie-row-nav-btn next">&#8250;</a>
+                    
+                    <div class="movie-row">
+                        <!-- Card 1 (Landscape version of Synapse) -->
+                        <div class="movie-card-container" id="trend-card-1">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_2_1781766620608.png" alt="Synapse Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">97% Match</span>
+                                        <span class="card-maturity">18+</span>
+                                        <span>1h 58m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Mind-Bending</span><span class="genre-dot">&#8226;</span><span>Mystery</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 (Landscape version of Drift) -->
+                        <div class="movie-card-container" id="trend-card-2">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_3_1781766641368.png" alt="Drift Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">93% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>1h 45m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Adrenaline</span><span class="genre-dot">&#8226;</span><span>Cyber-Racing</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 (Landscape version of Ashes) -->
+                        <div class="movie-card-container" id="trend-card-3">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_4_1781766664847.png" alt="Ashes Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">96% Match</span>
+                                        <span class="card-maturity">16+</span>
+                                        <span>2h 05m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Dark</span><span class="genre-dot">&#8226;</span><span>Sci-Fi Drama</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 (Landscape version of Echoes) -->
+                        <div class="movie-card-container" id="trend-card-4">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_5_1781766684637.png" alt="Echoes Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">92% Match</span>
+                                        <span class="card-maturity">18+</span>
+                                        <span>2h 02m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Atmospheric</span><span class="genre-dot">&#8226;</span><span>Suspenseful</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 (Landscape version of Stellar) -->
+                        <div class="movie-card-container" id="trend-card-5">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_1_1781766598490.png" alt="Stellar Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">99% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>2h 15m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Epic Journey</span><span class="genre-dot">&#8226;</span><span>Space Sci-Fi</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 (Landscape version of Synapse) -->
+                        <div class="movie-card-container" id="trend-card-6">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_2_1781766620608.png" alt="Synapse Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">94% Match</span>
+                                        <span class="card-maturity">18+</span>
+                                        <span>1h 58m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Cyberpunk</span><span class="genre-dot">&#8226;</span><span>Action</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ROW 3: Sci-Fi & Cyberpunk Favorites (Landscape Cards) -->
+            <section class="movie-row-container movie-row-landscape">
+                <a href="#" class="movie-row-title">Sci-Fi & Cyberpunk Favorites</a>
+                <div class="movie-row-slider-wrapper">
+                    <a href="#scifi-card-1" class="movie-row-nav-btn prev">&#8249;</a>
+                    <a href="#scifi-card-5" class="movie-row-nav-btn next">&#8250;</a>
+                    
+                    <div class="movie-row">
+                        <!-- Card 1 -->
+                        <div class="movie-card-container" id="scifi-card-1">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_4_1781766664847.png" alt="Ashes Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">95% Match</span>
+                                        <span class="card-maturity">16+</span>
+                                        <span>2h 05m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Survival</span><span class="genre-dot">&#8226;</span><span>Post-Apocalypse</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="movie-card-container" id="scifi-card-2">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_1_1781766598490.png" alt="Stellar Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">98% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>2h 15m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Space Exploration</span><span class="genre-dot">&#8226;</span><span>Wormhole</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="movie-card-container" id="scifi-card-3">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_2_1781766620608.png" alt="Synapse Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">95% Match</span>
+                                        <span class="card-maturity">18+</span>
+                                        <span>1h 58m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>AI Systems</span><span class="genre-dot">&#8226;</span><span>Cyber-Thriller</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="movie-card-container" id="scifi-card-4">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_3_1781766641368.png" alt="Drift Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">91% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>1h 45m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Racing</span><span class="genre-dot">&#8226;</span><span>Sci-Fi Future</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="movie-card-container" id="scifi-card-5">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_5_1781766684637.png" alt="Echoes Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">90% Match</span>
+                                        <span class="card-maturity">18+</span>
+                                        <span>2h 02m</span>
+                                        <span class="card-quality">Ultra 4K</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Supernatural</span><span class="genre-dot">&#8226;</span><span>Sci-Fi Mystery</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="movie-card-container" id="scifi-card-6">
+                            <div class="movie-card">
+                                <img class="movie-card-img" src="file:///C:/Users/Pranadeep%20Reddy/.gemini/antigravity/brain/94a1acf3-621a-4bf9-867d-adbde9b9c4ae/movie_poster_3_1781766641368.png" alt="Drift Poster">
+                                <div class="movie-card-hover-details">
+                                    <div class="card-actions">
+                                        <div class="card-actions-left">
+                                            <button class="card-btn play-circle">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                            </button>
+                                            <button class="card-btn">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-info">
+                                        <span class="card-match">94% Match</span>
+                                        <span class="card-maturity">13+</span>
+                                        <span>1h 45m</span>
+                                        <span class="card-quality">HD</span>
+                                    </div>
+                                    <div class="card-genres">
+                                        <span>Cyber-Action</span><span class="genre-dot">&#8226;</span><span>Sci-Fi Future</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-.5.5-1 1-1h3V2h-4c-2.5 0-5 1.5-5 5v1z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.52 8.52 0 0 1-5.3 1.83c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.5 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.871.508 9.388.508 9.388.508s7.517 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="footer-links">
+                <a href="#">Audio Description</a>
+                <a href="#">Help Center</a>
+                <a href="#">Gift Cards</a>
+                <a href="#">Media Center</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Jobs</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy</a>
+                <a href="#">Legal Notices</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Corporate Information</a>
+                <a href="#">Contact Us</a>
+            </div>
+
+            <button class="footer-service-code">Service Code</button>
+
+            <div class="footer-copyright">&copy; 1997-2026 Netflix, Inc.</div>
+        </footer>
+
+    </div>
+
+    <!-- ==========================================================================
+         LIGHTWEIGHT PRESETS & INTERACTION ACTIONS
+         ========================================================================== -->
+    <script>
+        // Setup automatic fallbacks for movie card posters if local files fail to load
+        document.querySelectorAll('.movie-card-img').forEach(img => {
+            img.addEventListener('error', () => {
+                const src = img.src;
+                if (src.includes('movie_poster_1')) {
+                    img.src = 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=400';
+                } else if (src.includes('movie_poster_2')) {
+                    img.src = 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=400';
+                } else if (src.includes('movie_poster_3')) {
+                    img.src = 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=400';
+                } else if (src.includes('movie_poster_4')) {
+                    img.src = 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=400';
+                } else if (src.includes('movie_poster_5')) {
+                    img.src = 'https://images.unsplash.com/photo-1509248961158-e54f6934749c?q=80&w=400';
+                } else {
+                    img.src = 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=400';
+                }
+            });
+            // Force re-triggering error handler if images are already in a broken state
+            if (img.naturalWidth === 0) {
+                img.dispatchEvent(new Event('error'));
+            }
+        });
+
+        // Smooth transparent-to-solid transition on navigation bar when user scrolls
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Simulating the Skeleton Loader dismissing after 1.5 seconds
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                const skeleton = document.getElementById('skeleton-container');
+                const mainContent = document.getElementById('main-content');
+                
+                // Fade out skeleton
+                skeleton.classList.add('fade-out');
+                
+                // Enable scroll on body and show main content
+                document.documentElement.classList.remove('skeleton-active');
+                mainContent.classList.add('visible');
+
+                // Completely remove skeleton from DOM after transition completes
+                setTimeout(() => {
+                    skeleton.style.display = 'none';
+                }, 800);
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
